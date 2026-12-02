@@ -10,11 +10,6 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-/*
-** This header groups all the subheaders of the project. Include this one if   -
-** you is not sure what you will use.
-*/
-
 #ifndef LIBFT_H
 # define LIBFT_H
 
@@ -88,7 +83,7 @@ char		*ft_ltox(long unsigned int dn, unsigned int font);
 char		*ft_utoa(unsigned int un);
 
 /*
-** Conditionals.
+** Type checking.
 */
 
 int			ft_isalnum(int c);
@@ -98,7 +93,7 @@ int			ft_isdigit(int c);
 int			ft_isprint(int c);
 
 /*
-** get_next_line.
+** Get next line.
 */
 
 int			ft_gnl(int fd, char **line);
