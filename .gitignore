@@ -4,7 +4,11 @@ main.c
 *.o
 *.swp
 *.swo
+compile_commands.json
+tags
 libftTester/
 out/
 debugf
 .vscode/
+.ccls-cache/
+build/
