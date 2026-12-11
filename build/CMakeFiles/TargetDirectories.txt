@@ -1,3 +1,0 @@
-/home/otaku_ocidental/workroot/libft/build/CMakeFiles/ft.dir
-/home/otaku_ocidental/workroot/libft/build/CMakeFiles/edit_cache.dir
-/home/otaku_ocidental/workroot/libft/build/CMakeFiles/rebuild_cache.dir

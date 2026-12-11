@@ -14,13 +14,14 @@ void tearDown(void)
 
 void test_if_ft_bzero_cleans_array(void)
 {
-	const size_t strs_len = 16 * sizeof (char);
-	char hello_str[strs_len] = "Hello World!";
-	char compare[strs_len];
+#define STRS_LEN    16
+	char hello_str[STRS_LEN] = "Hello World!";
+	char compare[STRS_LEN];
 
-	ft_bzero(hello_str, sizeof strs_len);
-	bzero(compare, strs_len);
-	TEST_ASSERT_EQUAL_MEMORY(hello_str, compare, strs_len);
+	ft_bzero(hello_str, sizeof (hello_str));
+	bzero(compare, sizeof (compare));
+	TEST_ASSERT_EQUAL_MEMORY(hello_str, compare, STRS_LEN);
+#undef STRS_LEN
 }
 
 int main(void)

@@ -1,16 +1,19 @@
-# 42 LIBFT
+# LIBFT
 
-This repo is a library of functions made in C where most of them are replicas of 
-standard libc, some are sugestions and others are my own idea.
-
-As it is part of 42cursus the functions writing follows rules stabilished by 
-the Norme V3 of École 42.
-
-If you found this repo because you're also a 42 student (or a computer science
-student at all), feel free to look at the for your reference. This library can 
-be used in real projects.
+This is a library meant to be a replacement for libc, in the sense that the 
+functions it provides should be replacements for libc ones, and do not relly
+on anything else than syscalls, inline asm whenever necessary or just pure C 
+syntax. It is compiled with GCC and is POSIX compliant.
 
 ## Building
 
-The project come with its own Makefile, and building should be simple, just 
-execute `make all`, and the static library will be built.
+Build should be simple. It has its CMakeLists.txt and a bash script for
+convinience. The bash script performs all the necessary steps to build, clean, 
+and rebuild the project, use the commands: `--all` to build and move the wanted 
+build artifacts to the root of the porject; `--clean` to clean the build 
+artifacts except for the library archive; `--fclean` to clean **all** the build 
+artifacts, **including** the library archive; `--re` to rebuild everything.
+
+## License
+
+This project is under MIT license, so you can use at your will.
