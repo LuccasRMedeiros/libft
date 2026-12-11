@@ -27,7 +27,7 @@
 #ifndef FT_FPRINTF_H
 # define FT_FPRINTF_H
 
-# include "libft.h"
+# include "../libft.h"
 
 # define P_FLAGS "0-"
 # define P_SIZES "123456789*"

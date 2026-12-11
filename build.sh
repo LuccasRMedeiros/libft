@@ -8,7 +8,7 @@ build() {
 	cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=ON ..
 	make -j12
 	mv libft.a compile_commands.json ..
-    ctags -R 
+    ctags -R --languages=C --exclude=.git --exclude=.ccls-cache --exclude=tests --exclude=docs --exclude=cmake --exclude=build .
 }
 
 clean() {

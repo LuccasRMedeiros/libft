@@ -30,6 +30,10 @@
 ** Macros for limits.
 */
 
+# undef INT_MAX
+# undef INT_MIN
+# undef LONG_MAX
+# undef LONG_MIN
 # define INT_MAX 2147483647
 # define INT_MIN -2147483648
 # define LONG_MAX 9223372036854775807
